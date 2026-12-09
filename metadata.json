@@ -1,0 +1,6 @@
+{
+  "name": "분실물 관리 및 보관 기한 계산기",
+  "description": "Firebase Firestore 기반 분실물 등록·반환 관리 및 습득일 기준 보관 기한 계산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
